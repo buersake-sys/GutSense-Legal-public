@@ -4,7 +4,7 @@ Help for **[App Name]**
 
 > Publication draft:
 
-> Replace the developer name and contact email before App Store release. This page describes the version reviewed on 10 December 2026.
+> Replace the developer name and contact email before App Store release. This page describes the version reviewed on 13 December 2026.
 
 ## What GutSense does
 
@@ -15,6 +15,10 @@ GutSense is a private, local-first journal for food and drinks, body sensations,
 ### Where are my records stored?
 
 In local app storage on your Apple device. The reviewed release has no GutSense account or cloud-sync service. Apple device backup and restore settings may affect what is retained outside the app container.
+
+### Does GutSense send app-usage analytics?
+
+The TelemetryDeck package is present in the project, but the current app code does not initialize it or send events. Usage analytics are not active in this build. This is separate from optional medicine lookup and Apple's speech or App Store services, which are described above and in the Privacy Policy.
 
 ### How do I delete a record?
 
@@ -52,6 +56,6 @@ Developer: [Developer Name]
 
 Please do not email detailed medical records, photos, or medication histories unless support specifically requests them through a secure channel. Include your app version, iOS version, and a short description of the issue. Expected response time: [Response Time].
 
-[Privacy Policy](privacy-policy.html) · [Terms of Use](terms.html)
+[Privacy Policy](privacy-policy.md) · [Terms of Use](terms.md)
 
 © [Developer Name] · [App Name]
