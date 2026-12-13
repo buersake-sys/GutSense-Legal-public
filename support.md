@@ -1,10 +1,12 @@
-# Support
+# 胃知技术支持 / GutSense Support
 
-Help for **[App Name]**
+> 发布前草稿 · 开发者署名与联系邮箱待确认。 / Draft pending publisher and contact details.
 
-> Publication draft:
+Help for **GutSense（胃知）**
 
-> Replace the developer name and contact email before App Store release. This page describes the version reviewed on 13 December 2026.
+使用问题请联系 [Contact Email]。请说明设备型号、系统版本和复现步骤，不要发送健康记录、照片或付款信息。
+
+在 Pro 页面点「恢复购买」可重新核验权益。订阅请前往 [Apple 订阅管理](https://apps.apple.com/account/subscriptions) 取消。删除 App 不会取消订阅。
 
 ## What GutSense does
 
@@ -14,11 +16,11 @@ GutSense is a private, local-first journal for food and drinks, body sensations,
 
 ### Where are my records stored?
 
-In local app storage on your Apple device. The reviewed release has no GutSense account or cloud-sync service. Apple device backup and restore settings may affect what is retained outside the app container.
+In local app storage on your Apple device. No account is required and GutSense does not sync entries to a developer server. Apple device backup and restore settings may affect what is retained outside the app container.
 
 ### Does GutSense send app-usage analytics?
 
-No, unless you enable Settings → Usage Analytics. It is off by default. If enabled, the app sends feature opens, record categories, and flow steps to TelemetryDeck, along with a hashed installation identifier and technical app/device context. It never sends journal text, medicine names, photos, or notes. Turning the setting off stops new events; events already queued may be delivered later. See the Privacy Policy for details.
+No, unless you enable Settings → Usage Analytics. It is off by default. If enabled, the app sends general interaction events without record categories or step numbers to TelemetryDeck, along with a hashed installation identifier and technical app/device context. It never sends journal text, medicine names, photos, or notes. Turning the setting off stops new events; events already queued may be delivered later. See the Privacy Policy for details.
 
 ### How do I delete a record?
 
@@ -40,13 +42,13 @@ Optional medicine-name or barcode lookup sends that query to the U.S. National L
 
 The app uses Apple's Speech framework to turn spoken food or medicine names into text. Processing may use Apple's speech-recognition service depending on device and language. You can deny permission and use the keyboard instead.
 
-### How do I restore a subscription?
+### How do I restore purchases or manage a subscription?
 
-Open the Pro screen and tap Restore Purchases using the same Apple Account used for the purchase. Apple controls billing and subscription management. Manage or cancel in iPhone Settings → Apple Account → Subscriptions.
+Use the Apple Account that made the purchase and select Restore Purchases on the Pro screen. For eligible Apple offers, select Redeem Apple Offer Code. A lifetime purchase has no renewal fee. [Manage subscriptions](https://apps.apple.com/account/subscriptions) or [request a refund](https://reportaproblem.apple.com/).
 
 ### Can I export or share my records?
 
-The Doctor Report screen can create a PDF summary for a selected period. Review the report before sharing; it may contain sensitive health information. The iOS share sheet sends it only to a destination you choose.
+With Pro, the Doctor Report screen can create a PDF summary for a selected period. Review the report before sharing; it may contain sensitive health information. The iOS share sheet sends it only to a destination you choose.
 
 ## Contact support
 
@@ -54,8 +56,8 @@ Email: [Contact Email]
 
 Developer: [Developer Name]
 
-Please do not email detailed medical records, photos, or medication histories unless support specifically requests them through a secure channel. Include your app version, iOS version, and a short description of the issue. Expected response time: [Response Time].
+Include the app version, iOS version and steps to reproduce the issue. Please omit medical details, photos and billing information.
 
 [Privacy Policy](privacy-policy.md) · [Terms of Use](terms.md)
 
-© [Developer Name] · [App Name]
+© [Developer Name] · GutSense（胃知）
