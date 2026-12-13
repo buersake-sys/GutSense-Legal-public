@@ -18,7 +18,7 @@ In local app storage on your Apple device. The reviewed release has no GutSense 
 
 ### Does GutSense send app-usage analytics?
 
-The TelemetryDeck package is present in the project, but the current app code does not initialize it or send events. Usage analytics are not active in this build. This is separate from optional medicine lookup and Apple's speech or App Store services, which are described above and in the Privacy Policy.
+No, unless you enable Settings → Usage Analytics. It is off by default. If enabled, the app sends feature opens, record categories, and flow steps to TelemetryDeck, along with a hashed installation identifier and technical app/device context. It never sends journal text, medicine names, photos, or notes. Turning the setting off stops new events; events already queued may be delivered later. See the Privacy Policy for details.
 
 ### How do I delete a record?
 
