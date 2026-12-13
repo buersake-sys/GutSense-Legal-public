@@ -20,7 +20,7 @@ Effective date: [Effective Date] · Last updated: 13 December 2026
 
 - Apple processes App Store subscription payments. GutSense does not receive your payment-card details.
 
-- The TelemetryDeck SDK package is linked in the Xcode project, but the reviewed app code does not initialize it or send analytics events. Usage analytics are therefore not active in this build. If this changes, this policy and the App Store privacy answers must be updated before release.
+- Optional app-usage analytics are off by default. They are sent to TelemetryDeck only if you enable “Usage Analytics” in Settings. You can turn them off there.
 
 ## 1. Who is responsible
 
@@ -42,7 +42,11 @@ Language, appearance, text size, selected body-model appearance, observation-per
 
 ### App usage analytics
 
-The TelemetryDeck Swift package (version 2.14.3) is linked as a dependency. In the source reviewed on 13 December 2026, GutSense does not import or initialize the SDK and does not call its signal APIs; this build therefore does not send app-usage analytics through TelemetryDeck. The SDK's own privacy manifest declares Product Interaction and Device ID for analytics, marked as not linked to the user and not used for tracking. Those declarations describe the SDK when used; they are not evidence that this app currently transmits those data. Before enabling the SDK, the publisher must disclose the exact event and identifier behavior, provide any required in-app choice, and update the App Store privacy answers and this policy.
+Optional analytics use TelemetryDeck SwiftSDK 2.14.3 and are disabled until you turn on **Settings → Usage Analytics**. If enabled, GutSense sends allowlisted events for feature opens, record categories, and clear-mode flow starts, completed steps, saves, and cancellations. Event parameters contain only fixed feature/category names and step numbers. They do not include the text or details of any journal entry.
+
+TelemetryDeck's SDK also attaches technical app/device context to each event, including the app and build version, operating-system version, device model, language/locale, region, time zone, screen dimensions/orientation, and certain accessibility/calendar settings. The SDK uses a default installation identifier and hashes it on the device before transmission; GutSense does not provide an account ID, email, or custom user identifier. The SDK privacy manifest declares Product Interaction and Device ID for analytics and declares no tracking. The App Privacy answers must still identify these categories according to Apple's definitions and the final SDK configuration. See [TelemetryDeck's privacy information](https://telemetrydeck.com/privacy/) and [user identification documentation](https://docs.telemetrydeck.com/sdk/official-sdk/swift/swift-user-identification/).
+
+Turning analytics off prevents GutSense from queuing new events. Events already queued while analytics was enabled may be delivered later if the device reconnects; they are not journal records. TelemetryDeck controls its service-side retention under its published terms and plan. You can disable future collection at any time in Settings.
 
 ### Voice input
 
@@ -78,9 +82,9 @@ Pattern summaries organize your own entries. They are not a diagnosis, do not es
 
 ## 4. Sharing and recipients
 
-GutSense has no public posting, comments, social profile, or user-to-user messaging in the reviewed version. It does not sell or share journal records for targeted advertising. Information leaves the device only for a user-initiated optional medicine lookup, Apple's speech recognition when needed, Apple's App Store transaction services, or when you choose a destination in the iOS share sheet to share a PDF. Any destination you select handles the shared report under its own terms.
+GutSense has no public posting, comments, social profile, or user-to-user messaging in the reviewed version. It does not sell or share journal records for targeted advertising. Information leaves the device for a user-initiated optional medicine lookup, Apple's speech recognition when needed, Apple's App Store transaction services, optional TelemetryDeck events when you enable analytics, or when you choose a destination in the iOS share sheet to share a PDF. Any destination you select handles the shared report under its own terms.
 
-Known service/platform recipients are Apple (Speech and App Store/StoreKit) and the U.S. National Library of Medicine RxNav/RxNorm for optional medicine lookups. TelemetryDeck is linked as an SDK package but is not initialized and receives no GutSense usage events in the reviewed source. No advertising, cross-app tracking, or third-party crash reporting is configured.
+Known service/platform recipients are Apple (Speech and App Store/StoreKit), the U.S. National Library of Medicine RxNav/RxNorm for optional medicine lookups, and TelemetryDeck for usage events only when you opt in. The app does not configure advertising, cross-app tracking, or third-party crash reporting. TelemetryDeck states that its SDK event service does not store IP addresses; review its current privacy terms for service location and retention details.
 
 ## 5. Retention and deletion
 
@@ -93,10 +97,11 @@ Known service/platform recipients are Apple (Speech and App Store/StoreKit) and 
 - GutSense does not keep a server-side journal copy in the reviewed version. It therefore cannot remotely retrieve or erase local records. Device backup and restore behavior is controlled by Apple and your device settings; exported PDFs may remain wherever you choose to save or share them.
 
 - Apple and RxNav control retention of information they receive under their own policies. The developer must verify RxNav request logging before publication.
+- If you enable analytics, TelemetryDeck may retain usage events under its published terms and plan. Use the in-app toggle to stop new events; already queued events may still be delivered. Contact [Contact Email] for questions about analytics associated with the app.
 
 ## 6. Your choices and privacy rights
 
-You can use the app without creating an account. You can access and edit entries in the app, delete entries, disable reminders, decline camera/photo/microphone/speech permissions, and use manual text entry instead of voice. You can skip medicine lookup and enter a medicine manually.
+You can use the app without creating an account. You can access and edit entries in the app, delete entries, disable reminders and optional analytics, decline camera/photo/microphone/speech permissions, and use manual text entry instead of voice. You can skip medicine lookup and enter a medicine manually.
 
 Where the GDPR, UK GDPR, California privacy laws, Japan's APPI, Korea's PIPA, or another privacy law applies, you may have rights such as access, correction, deletion, restriction, objection, portability, withdrawal of consent, or appeal. Exact rights and exceptions depend on applicable law and the data holder. To make a request about information held by [Developer Name], contact [Contact Email]. Because journal entries are stored locally and are not available to the developer, use in-app controls to access, export a report, or delete them. To exercise rights with Apple or RxNav, contact that provider through its privacy channels.
 
@@ -112,7 +117,7 @@ Records are stored in the app's local container using UserDefaults serialization
 
 ## 9. International transfers
 
-Optional medicine lookups are sent to RxNav/RxNorm in the United States. Apple's speech and App Store services may process information in locations described by Apple. The publisher should confirm provider roles, transfer mechanisms, and required notices for users in the EEA/UK, Japan, and Korea before release.
+Optional medicine lookups are sent to RxNav/RxNorm in the United States. Apple's speech and App Store services may process information in locations described by Apple. When enabled, TelemetryDeck receives usage events; TelemetryDeck currently states that its service runs in European data centers. The publisher should confirm provider roles, transfer mechanisms, and required notices for users in the EEA/UK, Japan, and Korea before release.
 
 ## 10. Changes and contact
 
@@ -120,7 +125,7 @@ We may update this policy when app behavior or legal requirements change. The cu
 
 Publisher checklist
 
-Before publishing: replace all bracketed fields; replace the contact email placeholder; verify RxNav logging and Apple Speech behavior; specify lawful bases, retention, and age; confirm whether TelemetryDeck will remain inactive or be enabled; if enabled, revise this policy and App Store privacy answers to match the shipped event schema; publish the Markdown file in the public GutSense-Legal-public repository; and add its GitHub URL to App Store Connect and the app.
+Before publishing: replace all bracketed fields; replace the contact email placeholder; verify RxNav logging, Apple Speech behavior, and TelemetryDeck's current retention/processing terms; specify lawful bases, retention, and age; confirm the final event schema and App Store privacy answers; publish this policy in the public GutSense-Legal-public repository; and add its URL to App Store Connect and the app.
 
 © [Developer Name] · [App Name] ·
 
