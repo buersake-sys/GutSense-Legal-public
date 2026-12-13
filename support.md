@@ -1,12 +1,20 @@
 # 胃知技术支持 / GutSense Support
 
-> 发布前草稿 · 开发者署名与联系邮箱待确认。 / Draft pending publisher and contact details.
-
 Help for **GutSense（胃知）**
 
-使用问题请联系 [Contact Email]。请说明设备型号、系统版本和复现步骤，不要发送健康记录、照片或付款信息。
+使用问题请联系 beqnwl@gmail.com。请说明设备型号、系统版本和复现步骤，不要发送健康记录、照片或付款信息。
 
 在 Pro 页面点「恢复购买」可重新核验权益。订阅请前往 [Apple 订阅管理](https://apps.apple.com/account/subscriptions) 取消。删除 App 不会取消订阅。
+
+## 问题反馈 / Feedback
+
+在「设置 → 问题反馈与建议」填写表单，阅读并勾选同意后预览邮件。只有在邮件应用中点发送才会提交给 jiangxiao（beqnwl@gmail.com）。请勿附带病历、日记、支付资料或他人的个人信息。
+
+In Settings → Report a problem, describe the issue and review the privacy notice. After consent, check your email before sending. If no email app is configured, you can copy the report and send it manually. Your email address and sender name are visible to the recipient. Device and version details are optional. No journal entries or crash logs are attached automatically. Only attach redacted screenshots or videos if necessary.
+
+日本語 · 設定の「問題の報告とご提案」から、説明を確認して同意し、メールの内容を確認して送信してください。送信者名とメールアドレスは受信者に表示されます。健康情報を含めないでください。
+
+한국어 · 설정의 ‘문제 신고 및 제안’에서 안내를 읽고 동의한 뒤 이메일을 확인하고 전송하세요. 수신자에게 발신자 이름과 이메일 주소가 표시됩니다. 건강 정보는 보내지 마세요.
 
 ## What GutSense does
 
@@ -52,12 +60,12 @@ With Pro, the Doctor Report screen can create a PDF summary for a selected perio
 
 ## Contact support
 
-Email: [Contact Email]
+Email: beqnwl@gmail.com
 
-Developer: [Developer Name]
+Developer: jiangxiao
 
 Include the app version, iOS version and steps to reproduce the issue. Please omit medical details, photos and billing information.
 
 [Privacy Policy](privacy-policy.md) · [Terms of Use](terms.md)
 
-© [Developer Name] · GutSense（胃知）
+© jiangxiao · GutSense（胃知）
