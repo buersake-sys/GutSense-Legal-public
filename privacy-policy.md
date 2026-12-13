@@ -2,11 +2,11 @@
 
 For **[App Name]**, operated by **[Developer Name]**
 
-Effective date: [Effective Date] · Last updated: 10 December 2026
+Effective date: [Effective Date] · Last updated: 13 December 2026
 
 > Release draft:
 
-> Replace every bracketed field and verify the data-controller details, provider retention, and legal bases before publishing. This policy describes the GutSense source code reviewed on 10 December 2026. It is not legal advice.
+> Replace every bracketed field and verify the data-controller details, provider retention, and legal bases before publishing. This policy describes the GutSense source code reviewed on 13 December 2026. It is not legal advice.
 
 ## At a glance
 
@@ -20,7 +20,7 @@ Effective date: [Effective Date] · Last updated: 10 December 2026
 
 - Apple processes App Store subscription payments. GutSense does not receive your payment-card details.
 
-- No advertising, cross-app tracking, analytics, or third-party crash-reporting SDK was found in the reviewed project.
+- The TelemetryDeck SDK package is linked in the Xcode project, but the reviewed app code does not initialize it or send analytics events. Usage analytics are therefore not active in this build. If this changes, this policy and the App Store privacy answers must be updated before release.
 
 ## 1. Who is responsible
 
@@ -39,6 +39,10 @@ Depending on what you enter, the app can store meal and drink names and tags; bo
 ### App preferences
 
 Language, appearance, text size, selected body-model appearance, observation-period settings, reminder settings, frequently used items, and subscription entitlement status are stored locally.
+
+### App usage analytics
+
+The TelemetryDeck Swift package (version 2.14.3) is linked as a dependency. In the source reviewed on 13 December 2026, GutSense does not import or initialize the SDK and does not call its signal APIs; this build therefore does not send app-usage analytics through TelemetryDeck. The SDK's own privacy manifest declares Product Interaction and Device ID for analytics, marked as not linked to the user and not used for tracking. Those declarations describe the SDK when used; they are not evidence that this app currently transmits those data. Before enabling the SDK, the publisher must disclose the exact event and identifier behavior, provide any required in-app choice, and update the App Store privacy answers and this policy.
 
 ### Voice input
 
@@ -76,7 +80,7 @@ Pattern summaries organize your own entries. They are not a diagnosis, do not es
 
 GutSense has no public posting, comments, social profile, or user-to-user messaging in the reviewed version. It does not sell or share journal records for targeted advertising. Information leaves the device only for a user-initiated optional medicine lookup, Apple's speech recognition when needed, Apple's App Store transaction services, or when you choose a destination in the iOS share sheet to share a PDF. Any destination you select handles the shared report under its own terms.
 
-Known service/platform recipients are Apple (Speech and App Store/StoreKit) and the U.S. National Library of Medicine RxNav/RxNorm for optional medicine lookups. There are no third-party analytics/ad SDKs in the reviewed project.
+Known service/platform recipients are Apple (Speech and App Store/StoreKit) and the U.S. National Library of Medicine RxNav/RxNorm for optional medicine lookups. TelemetryDeck is linked as an SDK package but is not initialized and receives no GutSense usage events in the reviewed source. No advertising, cross-app tracking, or third-party crash reporting is configured.
 
 ## 5. Retention and deletion
 
@@ -116,7 +120,7 @@ We may update this policy when app behavior or legal requirements change. The cu
 
 Publisher checklist
 
-Before publishing: replace all bracketed fields; replace the contact email placeholder; verify RxNav logging and Apple Speech behavior; specify lawful bases, retention, and age; publish the Markdown file in the public GutSense-Legal-public repository; and add its GitHub URL to App Store Connect and the app.
+Before publishing: replace all bracketed fields; replace the contact email placeholder; verify RxNav logging and Apple Speech behavior; specify lawful bases, retention, and age; confirm whether TelemetryDeck will remain inactive or be enabled; if enabled, revise this policy and App Store privacy answers to match the shipped event schema; publish the Markdown file in the public GutSense-Legal-public repository; and add its GitHub URL to App Store Connect and the app.
 
 © [Developer Name] · [App Name] ·
 
