@@ -1,18 +1,20 @@
-# Privacy Policy
+# 胃知隐私政策 / GutSense Privacy Policy
 
-For **[App Name]**, operated by **[Developer Name]**
+> 发布前草稿 · 开发者署名与联系邮箱待确认。 / Draft pending publisher and contact details.
 
-Effective date: [Effective Date] · Last updated: 13 December 2026
+For **GutSense（胃知）**, operated by **[Developer Name]**
 
-> Release draft:
+Effective date: 13 December 2026 · Last updated: 13 December 2026
 
-> Replace every bracketed field and verify the data-controller details, provider retention, and legal bases before publishing. This policy describes the GutSense source code reviewed on 13 December 2026. It is not legal advice.
+胃知无需注册。日记和回收站保存在设备上。语音输入可能由 Apple 处理，药品查询会把药名或条码发送给美国国家医学图书馆。使用统计默认关闭，开启后可在「设置 → 使用情况统计」中随时关闭。
+
+如需查阅、更正或删除记录，请使用应用内功能。删除全部本地数据不会取消订阅或移除设备备份、已分享的文件。隐私问题请联系 [Contact Email]，请勿发送病历或日记截图。
 
 ## At a glance
 
 - No account or sign-in is required.
 
-- Your food, body-sensation, bowel, medication, temperature, menstrual, note, and attachment records are stored in the app's local storage on your device. The reviewed app does not upload journal entries to a GutSense server and has no cloud-sync feature.
+- Your food, body-sensation, bowel, medication, temperature, menstrual, note, and attachment records are stored in the app's local storage on your device. GutSense does not upload journal entries to a GutSense server and has no cloud-sync feature.
 
 - If you choose voice input, the app uses Apple's Speech framework. Depending on device, language, and availability, audio may be processed by Apple speech-recognition services; the app does not save a raw audio recording file.
 
@@ -24,17 +26,17 @@ Effective date: [Effective Date] · Last updated: 13 December 2026
 
 ## 1. Who is responsible
 
-**Controller/operator:** [Developer Name], [Business or mailing address]. 
- **Privacy contact:** [Contact Email] 
- **EU/EEA or UK representative, if required:** [Name and contact details or “not applicable after assessment”].
+**Operator** · [Developer Name]
 
-The identity, address, contact details, and any required representative must be completed by the publisher before release. For information kept only on your device, you control the device and the app's local deletion actions; the developer does not have a server copy.
+**Privacy requests** · [Contact Email]
+
+Please do not include health records in support requests. We use your email address and the information you provide to respond, and retain correspondence only as needed to resolve the request or meet legal obligations.
 
 ## 2. Information the app handles
 
 ### Journal entries (stored locally)
 
-Depending on what you enter, the app can store meal and drink names and tags; body area, sensations, intensity, warning-sign selections, notes, dates, and durations; bowel form, color, and related selections; medicine names, form, route, quantity, unit, and barcode; temperature; menstrual period and flow; and coordinates used to place a marker on the illustrative body model. The app can also store photos you choose to attach. These records are serialized in the app's local UserDefaults storage. They are not sent to a GutSense backend in the reviewed version.
+Depending on what you enter, the app can store meal and drink names and tags; body area, sensations, intensity, warning-sign selections, notes, dates, and durations; bowel form, color, and related selections; medicine names, form, route, quantity, unit, and barcode; temperature; menstrual period and flow; and coordinates used to place a marker on the illustrative body model. The app can also store photos you choose to attach. The journal and trash are stored in a local file protected by iOS. GutSense does not upload these records to a developer server.
 
 ### App preferences
 
@@ -42,9 +44,9 @@ Language, appearance, text size, selected body-model appearance, observation-per
 
 ### App usage analytics
 
-Optional analytics use TelemetryDeck SwiftSDK 2.14.3 and are disabled until you turn on **Settings → Usage Analytics**. If enabled, GutSense sends allowlisted events for feature opens, record categories, and clear-mode flow starts, completed steps, saves, and cancellations. Event parameters contain only fixed feature/category names and step numbers. They do not include the text or details of any journal entry.
+Usage analytics are off by default. If you opt in, TelemetryDeck receives an activation event, general screen opens (home, settings, Pro or other), saves and workflow events such as starts, progress and exits. These help us identify where people encounter difficulty. We do not send record categories, step numbers, photos, journal text or other record contents.
 
-TelemetryDeck's SDK also attaches technical app/device context to each event, including the app and build version, operating-system version, device model, language/locale, region, time zone, screen dimensions/orientation, and certain accessibility/calendar settings. The SDK uses a default installation identifier and hashes it on the device before transmission; GutSense does not provide an account ID, email, or custom user identifier. The SDK privacy manifest declares Product Interaction and Device ID for analytics and declares no tracking. The App Privacy answers must still identify these categories according to Apple's definitions and the final SDK configuration. See [TelemetryDeck's privacy information](https://telemetrydeck.com/privacy/) and [user identification documentation](https://docs.telemetrydeck.com/sdk/official-sdk/swift/swift-user-identification/).
+TelemetryDeck's SDK also attaches technical app/device context to each event, including the app and build version, operating-system version, device model, language/locale, region, time zone, screen dimensions/orientation, and certain accessibility/calendar settings. The SDK uses a default installation identifier and hashes it on the device before transmission; GutSense does not provide an account ID, email, or custom user identifier. See [TelemetryDeck's privacy information](https://telemetrydeck.com/privacy/) and [user identification documentation](https://docs.telemetrydeck.com/sdk/official-sdk/swift/swift-user-identification/).
 
 Turning analytics off prevents GutSense from queuing new events. Events already queued while analytics was enabled may be delivered later if the device reconnects; they are not journal records. TelemetryDeck controls its service-side retention under its published terms and plan. You can disable future collection at any time in Settings.
 
@@ -54,15 +56,15 @@ When you start dictation, the app captures microphone input temporarily and send
 
 ### Optional medicine lookup
 
-When you search by medicine name or scan/submit a package barcode, the query is sent over HTTPS to RxNav/RxNorm endpoints operated by the U.S. National Library of Medicine. The lookup is optional; you can enter the medicine manually. The app's code does not send the rest of your journal entry or an app account ID to this API. The provider may receive technical request data such as an IP address. [Developer: verify and describe the provider's current request-log retention and applicable terms before publication.]
+When you search by medicine name or scan/submit a package barcode, the query is sent over HTTPS to RxNav/RxNorm endpoints operated by the U.S. National Library of Medicine. The lookup is optional; you can enter the medicine manually. The app's code does not send the rest of your journal entry or an app account ID to this API. The provider may receive technical request data such as an IP address. See the [National Library of Medicine privacy information](https://www.nlm.nih.gov/web_policies.html).
 
-### Subscriptions
+### Purchases and subscriptions
 
-Monthly and yearly Pro products are purchased and restored through StoreKit. Apple processes payment and account billing. The app reads verified StoreKit transaction/entitlement state to unlock Pro features and stores a local entitlement flag. The developer does not receive payment-card or bank information through the app. Apple's App Store and privacy terms apply to the purchase.
+Apple processes monthly and yearly subscriptions, one-time purchases and eligible offer codes. GutSense uses verified StoreKit transactions to display purchase history and check access, expiration and refunds. We do not receive your card or bank details.
 
 ### Notifications, camera, and photos
 
-Optional daily reminders are scheduled with Apple's local notification framework. Photos are selected with Apple's photo picker or captured with the camera and stored as part of a local journal entry. The app requests microphone and speech-recognition access only for voice entry. It does not request location, contacts, or HealthKit access in the reviewed source.
+Optional daily reminders are scheduled with Apple's local notification framework. Photos are selected with Apple's photo picker or captured with the camera and stored as part of a local journal entry. The app requests microphone and speech-recognition access only for voice entry. It does not request location, contacts, or HealthKit access.
 
 ## 3. How information is used
 
@@ -82,21 +84,21 @@ Pattern summaries organize your own entries. They are not a diagnosis, do not es
 
 ## 4. Sharing and recipients
 
-GutSense has no public posting, comments, social profile, or user-to-user messaging in the reviewed version. It does not sell or share journal records for targeted advertising. Information leaves the device for a user-initiated optional medicine lookup, Apple's speech recognition when needed, Apple's App Store transaction services, optional TelemetryDeck events when you enable analytics, or when you choose a destination in the iOS share sheet to share a PDF. Any destination you select handles the shared report under its own terms.
+GutSense has no public posting, comments, social profile, or user-to-user messaging. It does not sell or share journal records for targeted advertising. Information leaves the device for a user-initiated optional medicine lookup, Apple's speech recognition when needed, Apple's App Store transaction services, optional TelemetryDeck events when you enable analytics, or when you choose a destination in the iOS share sheet to share a PDF. Any destination you select handles the shared report under its own terms.
 
-Known service/platform recipients are Apple (Speech and App Store/StoreKit), the U.S. National Library of Medicine RxNav/RxNorm for optional medicine lookups, and TelemetryDeck for usage events only when you opt in. The app does not configure advertising, cross-app tracking, or third-party crash reporting. TelemetryDeck states that its SDK event service does not store IP addresses; review its current privacy terms for service location and retention details.
+Known service/platform recipients are Apple (Speech and App Store/StoreKit), the U.S. National Library of Medicine RxNav/RxNorm for optional medicine lookups, and TelemetryDeck for usage events only when you opt in. The app does not configure advertising, cross-app tracking, or third-party crash reporting.
 
 ## 5. Retention and deletion
 
-- Journal records remain in local app storage until you delete them or remove the app. Deleting an individual record moves it to the in-app trash for up to seven days, after which the app purges it. You can restore it from trash before purge.
+- Journal records remain in local app storage until you delete them or remove the app. Deleting an individual record moves it to the in-app trash. You can restore it within seven days. The app purges expired records during cleanup.
 
 - “Delete All Local Data” removes active entries, local photos, the trash, and app preferences. Individual entries moved to the trash can be restored for up to seven days; this full reset immediately removes the trash as well.
 
 - Preferences remain on the device until changed, reset, or the app's local data is removed.
 
-- GutSense does not keep a server-side journal copy in the reviewed version. It therefore cannot remotely retrieve or erase local records. Device backup and restore behavior is controlled by Apple and your device settings; exported PDFs may remain wherever you choose to save or share them.
+- GutSense does not keep a server-side journal copy. It therefore cannot remotely retrieve or erase local records. Device backup and restore behavior is controlled by Apple and your device settings; exported PDFs may remain wherever you choose to save or share them.
 
-- Apple and RxNav control retention of information they receive under their own policies. The developer must verify RxNav request logging before publication.
+- Apple and the National Library of Medicine apply their own retention practices to requests processed by their services. Deleting a local record does not delete requests already sent to them.
 - If you enable analytics, TelemetryDeck may retain usage events under its published terms and plan. Use the in-app toggle to stop new events; already queued events may still be delivered. Contact [Contact Email] for questions about analytics associated with the app.
 
 ## 6. Your choices and privacy rights
@@ -105,32 +107,22 @@ You can use the app without creating an account. You can access and edit entries
 
 Where the GDPR, UK GDPR, California privacy laws, Japan's APPI, Korea's PIPA, or another privacy law applies, you may have rights such as access, correction, deletion, restriction, objection, portability, withdrawal of consent, or appeal. Exact rights and exceptions depend on applicable law and the data holder. To make a request about information held by [Developer Name], contact [Contact Email]. Because journal entries are stored locally and are not available to the developer, use in-app controls to access, export a report, or delete them. To exercise rights with Apple or RxNav, contact that provider through its privacy channels.
 
-For California residents, the reviewed code contains no sale or sharing of journal data for cross-context behavioral advertising. If this changes, the publisher must update this statement, App Privacy answers, and opt-out tools before release.
+GutSense does not sell journal data or share it for cross-context behavioral advertising.
 
 ## 7. Security
 
-Records are stored in the app's local container using UserDefaults serialization. The reviewed app does not implement encrypted database storage or a Face ID lock, and does not offer cloud sync. Use your device passcode and keep your operating system updated. Do not treat the app as a secure medical-record system.
+GutSense uses iOS Complete File Protection for the journal archive and newly generated PDF reports. The app attempts to remove the temporary PDF after the share sheet closes. Preferences and some recent selections use local app settings. Protect your device with a passcode. GutSense has no separate Face ID lock.
 
 ## 8. Children
 
-[Developer: state the intended minimum age and how requests involving children are handled under each market's law.] The app is a personal wellbeing journal and is not designed as a child-directed service.
+GutSense is not directed at children. If you believe a child has sent us personal information, please contact us without including the child’s medical details so we can investigate and address the request.
 
 ## 9. International transfers
 
-Optional medicine lookups are sent to RxNav/RxNorm in the United States. Apple's speech and App Store services may process information in locations described by Apple. When enabled, TelemetryDeck receives usage events; TelemetryDeck currently states that its service runs in European data centers. The publisher should confirm provider roles, transfer mechanisms, and required notices for users in the EEA/UK, Japan, and Korea before release.
+Medicine queries are sent to the United States. Apple and TelemetryDeck may process requests outside your country. You can use manual entry, skip online lookup and leave analytics off.
 
 ## 10. Changes and contact
 
 We may update this policy when app behavior or legal requirements change. The current version will be posted at the public URL linked in the App Store listing. For privacy questions, contact [Contact Email].
 
-Publisher checklist
-
-Before publishing: replace all bracketed fields; replace the contact email placeholder; verify RxNav logging, Apple Speech behavior, and TelemetryDeck's current retention/processing terms; specify lawful bases, retention, and age; confirm the final event schema and App Store privacy answers; publish this policy in the public GutSense-Legal-public repository; and add its URL to App Store Connect and the app.
-
-© [Developer Name] · [App Name] ·
-
-Support
-
-·
-
-Terms
+[Support](support.md) · [Terms of Use](terms.md)
