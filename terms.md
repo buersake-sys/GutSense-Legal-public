@@ -1,8 +1,6 @@
 # 胃知用户协议 / GutSense Terms of Use
 
-> 发布前草稿 · 开发者署名与联系邮箱待确认。 / Draft pending publisher and contact details.
-
-For **GutSense（胃知）** by **[Developer Name]**
+For **GutSense（胃知）** by **jiangxiao**
 
 Effective date: 13 December 2026 · Last updated: 13 December 2026
 
@@ -12,7 +10,7 @@ Effective date: 13 December 2026 · Last updated: 13 December 2026
 
 ## 1. The service
 
-[Developer Name] provides GutSense（胃知） as a personal food and wellbeing journal. The current app stores entries on your device and does not require an account or offer developer-operated cloud sync. Features may change as the app is updated.
+jiangxiao provides GutSense（胃知） as a personal food and wellbeing journal. The current app stores entries on your device and does not require an account or offer developer-operated cloud sync. Features may change as the app is updated.
 
 ## 2. Not medical advice or emergency care
 
@@ -34,6 +32,8 @@ Voice input uses Apple's Speech framework and may require processing by Apple, s
 
 Optional usage analytics are disabled by default and are sent to TelemetryDeck only if enabled in Settings. They include general interaction events without record categories or step numbers plus the SDK's hashed installation identifier and technical app/device context. Journal contents are excluded. Turning analytics off prevents new events; events already queued may be delivered later. See the Privacy Policy for the current details.
 
+Feedback is voluntary. Review the [feedback privacy notice](privacy-policy.md) before sending a report. Do not include sensitive health information or other people’s personal data.
+
 ## 6. Pro subscriptions and in-app purchases
 
 Pro subscriptions, if available in your storefront, are purchased through Apple's in-app purchase system. Available plans, billing period, localized price, renewal details, introductory offers (if any), and included features are shown in the app or Apple's purchase sheet before confirmation. The exact plan and price offered to you are those displayed by Apple at purchase.
@@ -48,7 +48,7 @@ Use the app lawfully and do not interfere with its security, reverse engineer it
 
 ## 8. Availability, disclaimers, and liability
 
-The app is provided subject to applicable consumer protection law. Except where the law does not allow it, [Developer Name] does not warrant uninterrupted availability or that records can be recovered after device loss, app removal, operating-system changes, or storage failure. Nothing in these terms excludes non-waivable consumer rights or liability that cannot legally be excluded.
+The app is provided subject to applicable consumer protection law. Except where the law does not allow it, jiangxiao does not warrant uninterrupted availability or that records can be recovered after device loss, app removal, operating-system changes, or storage failure. Nothing in these terms excludes non-waivable consumer rights or liability that cannot legally be excluded.
 
 ## 9. Termination and changes
 
@@ -58,6 +58,6 @@ You may stop using the app at any time. We may update or discontinue features as
 
 The license shown for GutSense on the App Store applies. Where no custom license is supplied, the [Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) governs the app license. These terms supplement that license and do not limit mandatory consumer rights under applicable law.
 
-For questions, contact [Developer Name] at [Contact Email].
+For questions, contact jiangxiao at beqnwl@gmail.com.
 
 [Privacy Policy](privacy-policy.md) · [Support](support.md)
