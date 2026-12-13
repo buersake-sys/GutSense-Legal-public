@@ -1,14 +1,12 @@
 # 胃知隐私政策 / GutSense Privacy Policy
 
-> 发布前草稿 · 开发者署名与联系邮箱待确认。 / Draft pending publisher and contact details.
-
-For **GutSense（胃知）**, operated by **[Developer Name]**
+For **GutSense（胃知）**, operated by **jiangxiao**
 
 Effective date: 13 December 2026 · Last updated: 13 December 2026
 
 胃知无需注册。日记和回收站保存在设备上。语音输入可能由 Apple 处理，药品查询会把药名或条码发送给美国国家医学图书馆。使用统计默认关闭，开启后可在「设置 → 使用情况统计」中随时关闭。
 
-如需查阅、更正或删除记录，请使用应用内功能。删除全部本地数据不会取消订阅或移除设备备份、已分享的文件。隐私问题请联系 [Contact Email]，请勿发送病历或日记截图。
+如需查阅、更正或删除记录，请使用应用内功能。删除全部本地数据不会取消订阅或移除设备备份、已分享的文件。隐私问题请联系 beqnwl@gmail.com，请勿发送病历或日记截图。
 
 ## At a glance
 
@@ -24,11 +22,23 @@ Effective date: 13 December 2026 · Last updated: 13 December 2026
 
 - Optional app-usage analytics are off by default. They are sent to TelemetryDeck only if you enable “Usage Analytics” in Settings. You can turn them off there.
 
+## 问题反馈 / Feedback
+
+在「设置 → 问题反馈与建议」填写表单，阅读并勾选同意后预览邮件。只有在邮件应用中点发送才会提交给 jiangxiao（beqnwl@gmail.com）。请勿附带病历、日记、支付资料或他人的个人信息。
+
+In Settings → Report a problem, describe the issue and review the privacy notice. After consent, check your email before sending. If no email app is configured, you can copy the report and send it manually. Your email address and sender name are visible to the recipient. Device and version details are optional. No journal entries or crash logs are attached automatically. Only attach redacted screenshots or videos if necessary.
+
+日本語 · 設定の「問題の報告とご提案」から、説明を確認して同意し、メールの内容を確認して送信してください。送信者名とメールアドレスは受信者に表示されます。健康情報を含めないでください。
+
+한국어 · 설정의 ‘문제 신고 및 제안’에서 안내를 읽고 동의한 뒤 이메일을 확인하고 전송하세요. 수신자에게 발신자 이름과 이메일 주소가 표시됩니다. 건강 정보는 보내지 마세요.
+
+We use feedback only to respond, troubleshoot and improve features, performance and reliability. We do not use it for marketing, sell, rent or trade it, or publicly identify you without consent. Your email provider and Gmail may process messages abroad. We keep support messages only as long as necessary to resolve the issue or meet legal obligations, then delete them. Your own sent messages and provider backups are separate. Contact beqnwl@gmail.com to request access, correction or deletion. Feedback is independent of optional usage analytics.
+
 ## 1. Who is responsible
 
-**Operator** · [Developer Name]
+**Operator** · jiangxiao
 
-**Privacy requests** · [Contact Email]
+**Privacy requests** · beqnwl@gmail.com
 
 Please do not include health records in support requests. We use your email address and the information you provide to respond, and retain correspondence only as needed to resolve the request or meet legal obligations.
 
@@ -99,13 +109,13 @@ Known service/platform recipients are Apple (Speech and App Store/StoreKit), the
 - GutSense does not keep a server-side journal copy. It therefore cannot remotely retrieve or erase local records. Device backup and restore behavior is controlled by Apple and your device settings; exported PDFs may remain wherever you choose to save or share them.
 
 - Apple and the National Library of Medicine apply their own retention practices to requests processed by their services. Deleting a local record does not delete requests already sent to them.
-- If you enable analytics, TelemetryDeck may retain usage events under its published terms and plan. Use the in-app toggle to stop new events; already queued events may still be delivered. Contact [Contact Email] for questions about analytics associated with the app.
+- If you enable analytics, TelemetryDeck may retain usage events under its published terms and plan. Use the in-app toggle to stop new events; already queued events may still be delivered. Contact beqnwl@gmail.com for questions about analytics associated with the app.
 
 ## 6. Your choices and privacy rights
 
 You can use the app without creating an account. You can access and edit entries in the app, delete entries, disable reminders and optional analytics, decline camera/photo/microphone/speech permissions, and use manual text entry instead of voice. You can skip medicine lookup and enter a medicine manually.
 
-Where the GDPR, UK GDPR, California privacy laws, Japan's APPI, Korea's PIPA, or another privacy law applies, you may have rights such as access, correction, deletion, restriction, objection, portability, withdrawal of consent, or appeal. Exact rights and exceptions depend on applicable law and the data holder. To make a request about information held by [Developer Name], contact [Contact Email]. Because journal entries are stored locally and are not available to the developer, use in-app controls to access, export a report, or delete them. To exercise rights with Apple or RxNav, contact that provider through its privacy channels.
+Where the GDPR, UK GDPR, California privacy laws, Japan's APPI, Korea's PIPA, or another privacy law applies, you may have rights such as access, correction, deletion, restriction, objection, portability, withdrawal of consent, or appeal. Exact rights and exceptions depend on applicable law and the data holder. To make a request about information held by jiangxiao, contact beqnwl@gmail.com. Because journal entries are stored locally and are not available to the developer, use in-app controls to access, export a report, or delete them. To exercise rights with Apple or RxNav, contact that provider through its privacy channels.
 
 GutSense does not sell journal data or share it for cross-context behavioral advertising.
 
@@ -123,6 +133,6 @@ Medicine queries are sent to the United States. Apple and TelemetryDeck may proc
 
 ## 10. Changes and contact
 
-We may update this policy when app behavior or legal requirements change. The current version will be posted at the public URL linked in the App Store listing. For privacy questions, contact [Contact Email].
+We may update this policy when app behavior or legal requirements change. The current version will be posted at the public URL linked in the App Store listing. For privacy questions, contact beqnwl@gmail.com.
 
 [Support](support.md) · [Terms of Use](terms.md)
