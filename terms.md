@@ -30,7 +30,7 @@ Records are stored in app-local storage. You can edit or delete them using the i
 
 Voice input uses Apple's Speech framework and may require processing by Apple, subject to Apple's applicable terms. Optional medicine lookup sends the medicine name or barcode to RxNav/RxNorm, operated by the U.S. National Library of Medicine. App Store subscriptions are processed by Apple. Third-party services are subject to their own terms and privacy practices. You may use keyboard entry and skip medicine lookup.
 
-The TelemetryDeck SDK package is linked in the project, but the current app code does not initialize it or send usage events. If app analytics are enabled in a future version, the Privacy Policy and any applicable in-app disclosure will describe the event data and controls for that version.
+Optional usage analytics are disabled by default and are sent to TelemetryDeck only if enabled in Settings. They include allowlisted feature, record-category, and flow-step events plus the SDK's hashed installation identifier and technical app/device context. Journal contents are excluded. Turning analytics off prevents new events; events already queued may be delivered later. See the Privacy Policy for the current details.
 
 ## 6. Pro subscriptions and in-app purchases
 
