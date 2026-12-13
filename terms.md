@@ -2,7 +2,7 @@
 
 For **[App Name]** by **[Developer Name]**
 
-Effective date: [Effective Date] · Last updated: 10 December 2026
+Effective date: [Effective Date] · Last updated: 13 December 2026
 
 > Release draft:
 
@@ -29,6 +29,8 @@ Records are stored in app-local storage. You can edit or delete them using the i
 ## 5. Optional third-party services
 
 Voice input uses Apple's Speech framework and may require processing by Apple, subject to Apple's applicable terms. Optional medicine lookup sends the medicine name or barcode to RxNav/RxNorm, operated by the U.S. National Library of Medicine. App Store subscriptions are processed by Apple. Third-party services are subject to their own terms and privacy practices. You may use keyboard entry and skip medicine lookup.
+
+The TelemetryDeck SDK package is linked in the project, but the current app code does not initialize it or send usage events. If app analytics are enabled in a future version, the Privacy Policy and any applicable in-app disclosure will describe the event data and controls for that version.
 
 ## 6. Pro subscriptions and in-app purchases
 
@@ -62,6 +64,6 @@ Apple Standard EULA
 
 . [Developer: confirm whether to use Apple's standard EULA or a custom EULA in App Store Connect.]
 
-[Privacy Policy](privacy-policy.html) · [Support](support.html)
+[Privacy Policy](privacy-policy.md) · [Support](support.md)
 
 © [Developer Name] · [App Name]
