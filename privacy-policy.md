@@ -2,7 +2,7 @@
 
 For **GutSense（胃知）**, operated by **jiangxiao**
 
-Effective date: 13 December 2026 · Last updated: 13 December 2026
+Effective date: 13 December 2026 · Last updated: 19 December 2026
 
 胃知无需注册。日记和回收站保存在设备上。语音输入可能由 Apple 处理，药品查询会把药名或条码发送给美国国家医学图书馆。使用统计默认关闭，开启后可在「设置 → 使用情况统计」中随时关闭。
 
@@ -68,6 +68,10 @@ When you start dictation, the app captures microphone input temporarily and send
 
 When you search by medicine name or scan/submit a package barcode, the query is sent over HTTPS to RxNav/RxNorm endpoints operated by the U.S. National Library of Medicine. The lookup is optional; you can enter the medicine manually. The app's code does not send the rest of your journal entry or an app account ID to this API. The provider may receive technical request data such as an IP address. See the [National Library of Medicine privacy information](https://www.nlm.nih.gov/web_policies.html).
 
+### Optional encrypted backup
+
+You can export a password-protected file containing journal entries, attached photos and observation plans. Encryption and decryption occur on your device. GutSense does not store the backup password. You choose where to save the file. Restoring merges entries and plans, keeping the local version when IDs match. Keep the file and password in a trusted place. Exported files may remain after local data is deleted.
+
 ### Purchases and subscriptions
 
 Apple processes monthly and yearly subscriptions, one-time purchases and eligible offer codes. GutSense uses verified StoreKit transactions to display purchase history and check access, expiration and refunds. We do not receive your card or bank details.
@@ -94,7 +98,7 @@ Pattern summaries organize your own entries. They are not a diagnosis, do not es
 
 ## 4. Sharing and recipients
 
-GutSense has no public posting, comments, social profile, or user-to-user messaging. It does not sell or share journal records for targeted advertising. Information leaves the device for a user-initiated optional medicine lookup, Apple's speech recognition when needed, Apple's App Store transaction services, optional TelemetryDeck events when you enable analytics, or when you choose a destination in the iOS share sheet to share a PDF. Any destination you select handles the shared report under its own terms.
+GutSense has no public posting, comments, social profile, or user-to-user messaging. It does not sell or share journal records for targeted advertising. Information leaves the device for a user-initiated optional medicine lookup, Apple's speech recognition when needed, Apple's App Store transaction services, optional TelemetryDeck events when you enable analytics, or when you choose a destination to share a PDF or encrypted backup. Any destination you select handles the shared report under its own terms.
 
 Known service/platform recipients are Apple (Speech and App Store/StoreKit), the U.S. National Library of Medicine RxNav/RxNorm for optional medicine lookups, and TelemetryDeck for usage events only when you opt in. The app does not configure advertising, cross-app tracking, or third-party crash reporting.
 
@@ -106,7 +110,7 @@ Known service/platform recipients are Apple (Speech and App Store/StoreKit), the
 
 - Preferences remain on the device until changed, reset, or the app's local data is removed.
 
-- GutSense does not keep a server-side journal copy. It therefore cannot remotely retrieve or erase local records. Device backup and restore behavior is controlled by Apple and your device settings; exported PDFs may remain wherever you choose to save or share them.
+- GutSense does not keep a server-side journal copy. It therefore cannot remotely retrieve or erase local records. Device backup and restore behavior is controlled by Apple and your device settings; exported PDFs and encrypted backups may remain wherever you choose to save or share them.
 
 - Apple and the National Library of Medicine apply their own retention practices to requests processed by their services. Deleting a local record does not delete requests already sent to them.
 - If you enable analytics, TelemetryDeck may retain usage events under its published terms and plan. Use the in-app toggle to stop new events; already queued events may still be delivered. Contact beqnwl@gmail.com for questions about analytics associated with the app.
